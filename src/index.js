@@ -1,3 +1,1 @@
-const { ReinvyClient } = require("./client");
-
-module.exports = { ReinvyClient };
+module.exports = { ...require("./client"), ...require("./assistant") };

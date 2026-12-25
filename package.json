@@ -1,10 +1,10 @@
 {
   "name": "@reinvy/sdk",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Official SDK for Reinvy AI Systems",
   "main": "src/index.js",
   "scripts": {
-    "test": "jest --forceExit"
+    "test": "node --test --test-isolation=none"
   },
   "keywords": [
     "reinvy",
@@ -12,10 +12,11 @@
     "sdk"
   ],
   "license": "MIT",
-  "dependencies": {
-    "axios": "^1.7.2"
-  },
-  "devDependencies": {
-    "jest": "^29.7.0"
+  "types": "src/index.d.ts",
+  "files": [
+    "src"
+  ],
+  "engines": {
+    "node": ">=22"
   }
 }

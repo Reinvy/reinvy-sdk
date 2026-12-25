@@ -1,5 +1,7 @@
 # 🗺️ reinvy-sdk — Implementation Plan
 
+> Implementasi lintas repo berlangsung di feat/reinvy-ecosystem. Lihat README.md dan test/ untuk status aktual. Tabel awal di bawah adalah rencana historis.
+
 > **Tipe:** Shared Library — npm Package  
 > **Posisi:** Depends on `reinvy-core` API contract. Consumed by semua interface projects.  
 > **Referensi:** [Root plan.md](../plan.md) | [PRD](prd.md)
